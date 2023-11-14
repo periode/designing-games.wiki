@@ -1,6 +1,8 @@
+# Readings
+
 This page includes more theoretical resources, pertaining to game studies.
 
-### environmental storytelling
+# Environmental Storytelling
 
 - [Kevin Lynch - The Image of the City](https://github.com/periode/virtual-worls/blob/master/resources/readings/lynch_the_image_of_the_city.pdf)
 - - Particularly chapters I and III, in which Lynch highlights some categories which constitute our *mental map* of a city.
@@ -11,7 +13,7 @@ This page includes more theoretical resources, pertaining to game studies.
 - [Henry Jenkins - Game Design as Narrative Architecture](https://web.mit.edu/~21fms/People/henry3/games&narrative.html)
 - - The principle of game design seen as laying out a "story space" for the player to explore and compose as they want.
 
-### interactive and responsive spaces
+### Interactive and Responsive spaces
 
 - [Myron Krueger - Rersponsive Environments](http://www.ctcs505.com/wp-content/uploads/2016/01/Krueger.pdf)
 - - The founding father of artistic interactive environments, on how to design a human-first digital space.
