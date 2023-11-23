@@ -36,7 +36,6 @@
 ### Homework (due next session)
 
 - Include and code one new rule, goal or exception in your Pong prototype
-- Work on your paper prototype to present to the class
 - Play one game from <https://pippinbarr.com/games/>. Come ready to discuss it in class
 - (OPTIONAL) Read [Computation: Is Your Computer Having Fun?](https://watermark.silverchair.com/c000900_9780262375115.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAA1AwggNMBgkqhkiG9w0BBwagggM9MIIDOQIBADCCAzIGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMhW-9Q6UTeebUueTrAgEQgIIDAzQGXSZmOL8gj6u7hzNUplfh55ssjxIYWc-MSPYVXe8AGuCjG6L-LcLhjK6OZfcwMwJ3boQqxPXUmlZ-E033T1twMKEAvuxWuVPLVewnfZhnTjC8Ls4gKp13HgEhvjj8xpy2hXeGk8do8UYYKlRVVbKaQeBqxVVflyoAdWR8CSKyrtV1QA8qXvc-PPztYeEB2z2-zQkewyn8sJPA50KhzQf4Y5G9KWjfWma1svsJtqwkMCc7G5WlbCeFNfa4YysRQVfWleTE17Esy_krCqCYOkfG4u79_yYugYcHbvHX_ixRNnXkw6WtIbUgZu0GYNGBh28g0eAPfIbhlNYF2dUy8OvmqFZO8G69JyCd0rHFYlCBO48U6SJkq-6hycnIF0W_w3c68cgf5qpmnd24pTcGy2EL6gFJYMayMxOlteDTGXNLDsMLCF_M_ERBRojxOdfUnDMC2PEiheXDIRWtW_O92dd9vkcGJa8mT-2hAm9wUvVulXytryh65_xJ9FI6RnJrq5qKAX8Z9hsZesEAOH1kNpl5FPsQzmnaIKu2QS5Ft2RkL2Ko-nEZC6166wvmqPMhnBqVpFCtUOZx8DFcwMrFKWlU_5oZ7_5kdiSqNDFMsbhtGrrMDTGDDXU9GhsZoTXjJB999ubL03g1Zq21xQQcow9WvEggPPfPWXI2mz2c8zIR4f1JqcvGvkzE3dUAef0XLQGEnIUvL_6PPxhzj9BBYfIH6nZCqEhcIYmK5QamgHRSNDoip1NakuV1b5DNgZgaF7Gq8l0uj3h5VX5XxN3eiIGWpRkq7LUM8oxE3xWr_9dvF6zbYxuozhacbq_VohxvBvFZo4EECCB8KrVq_1V6vHgEvYLLejbsHK1O81MxE2NirjyilRJEsmgCvIkzQsIzarJ-DFeBOJ3pxkOKeEZDtMygfPl3bQWcoUCyrL9NfkBDf8FhVSe2eOtAdv7y7Grou0F6mD7MK1MHSRDgz7j7B_VKF70v1ZpsJdyb_dd71c43iCUuM9cW2mBQ1ZDGknG4yW973Q) from The Stuff Games are Made Of, by Pippin Barr,  (approx 15 pages or 45 minutes of reading)
 
@@ -49,14 +48,14 @@
 
 ### Outlines
 
-- Present your paper core prototype in a playtesting session
 - Overview of different kinds of skillful, random, reflective and performative mechanics
 - Guest lecture: Marina Diez
+- Audio-visual assets in Unity
 
 ### Homework (due next session)
 
 - Read [Game Loop](http://gameprogrammingpatterns.com/game-loop.html) (approx 60 minutes of reading)
-- Replace the audio-visual components of your Pong game
+- Work on your paper prototype to present to the class
 
 ## Class 4 – Game Development Workflows
 
@@ -68,7 +67,7 @@
 ### Outlines
 
 - Discuss the reading
-- Present your reviewed prototype, including narrative elements
+- Present your paper core prototype in a playtesting session
 - Tutorial: Working in Unity collaboratively
 
 ### Homework (due next session)
