@@ -46,6 +46,7 @@ You can install Unity with the [Unity Hub](https://unity.com/download), and the 
 
 ## Collaborating online
 
+- [Getting Started With Plastic SCM](https://learn.unity.com/project/getting-started-with-plastic-scm?publish=true)
 - [Setting up Plastic SCM](https://unity.com/support-services/redeem/plastic-scm)
 
 # Additional Software
