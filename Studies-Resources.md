@@ -2,6 +2,11 @@
 
 This page includes more theoretical resources, pertaining to game studies.
 
+## Interactive Storytelling
+
+- [Ghost in the Empathy Machine: Exploring the Player-Character Connection in 'Life is Strange: True Colors'](https://gdcvault.com/play/1027732/Ghost-in-the-Empathy-Machine)
+- - An overview of how to establish player-character emotional relationship.
+
 ## Environmental Storytelling
 
 - [Kevin Lynch - The Image of the City](https://github.com/periode/virtual-worls/blob/master/resources/readings/lynch_the_image_of_the_city.pdf)
