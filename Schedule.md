@@ -2,6 +2,8 @@
 
 ## Class 1 – Introduction
 
+In this session, we will introduce the class, the field of game design, and the tool we will be working with (Unity). We'll look at the breadth of games and the depth of game design, and what goes into games development.
+
 ### Objectives
 
 - Introduce the overall class topics
@@ -22,6 +24,8 @@
 
 ## Class 2 – Prototyping Games
 
+In this session, we focus on brainstorming games: how do we come up with goals? with rules? with mechanics? We will see how we can represent a digital game in physical form, with just paper, dice, tokens, etc.
+
 ### Objectives
 
 - Get familiar with paper prototyping
@@ -41,6 +45,8 @@
 
 ## Class 3 – Core Mechanics
 
+In this session, we focus on the concept of mechanic: what kinds of actions can be taken by a player? how do we decide which one works best? We will look at some examples of actual games, as well as modify some exercise games to explore the different solutions to arbitrary obstacles. Students will be presenting their ideas for games and we will be forming groups.
+
 ### Objectives
 
 - Learn about the core actions taken in a game
@@ -58,6 +64,8 @@
 - Work on your paper prototype to present to the class
 
 ## Class 4 – Game Development Workflows
+
+In this session, we will focus on the programming-side of game development. How do we organize the work, the assets and the code? How can we collaborate on a single codebase without conflicts?
 
 ### Objectives
 
@@ -78,6 +86,8 @@
 
 ## Class 5 – Ludology and Narratology
 
+This session will provide an overview of the (former) debate between story and mechanic: how do we combine the linear and non-linear? How do we adapt the story to the actions of the player, and how do we frame the actions of the player within a particular story context?
+
 ### Objectives
 
 - Introduce the relationship between fiction and action in a game world
@@ -97,6 +107,8 @@
 
 ## Class 6 – Systems, Agents and Objects
 
+In this session, we look at games as autonomous dynamic systems, especially through the example of simulations. How does a simulation create a world? How can we fine tune it?
+
 ### Objectives
 
 - Introduce the concepts of balance and emergence
@@ -115,6 +127,8 @@
 
 ## Class 7 – Uncertainty, Agency and Information
 
+This session looks at how information can be managed in order to create tension and resolution in a game. There are different kinds of certainties that can be communicated to the player, and different ways for the player to respond to such uncertainty.
+
 ### Objectives
 
 - Playtest of the digital prototypes
@@ -132,24 +146,9 @@
 - Reading from Homo Ludens (approx 20 pages or 60 minutes of reading)
 - Implement the essential sounds of your game
 
-## Class 8 – Games and Culture
+## Class 8 – Tutorials and Access
 
-### Objectives
-
-- Understand the connections between play, rules and politics
-- Re-assess development plan through individual playtest
-
-### Outlines
-
-- Guest Lecture: Sabine Harrer
-- Group work: make progress on development
-
-### Assessment
-
-- Create a page on [itch.io](https://itch.io) to publish your game
-- Find people who are not in the class to playtest your game, and come ready to report
-
-## Class 9 – Tutorials and Access
+This session focuses on what happens _before_ and _after_ the players start the game. How do you convey the world of the game beyond the strict limits of the game? How do you use different media to carry over the same story?
 
 ### Objectives
 
@@ -158,7 +157,7 @@
 
 ### Outlines
 
-- Lecture: the magic circle, implicit and explicit rules
+- Lecture: transmedia storytelling and access
 - Tutorial: video documentation from within Unity
 - Report on the external playtest
 - Group work: make progress on development
@@ -167,6 +166,26 @@
 
 - Complete your itch.io page, including the ruleset
 - Finish your game and come ready to present it in class
+
+
+## Class 9 - Games and Culture
+
+This session looks at the relationship between games and culture, and whether play extends beyond a cetain magic circle.
+
+### Objectives
+
+- Understand the connections between play, rules and politics
+- Re-assess development plan through individual playtest
+
+### Outlines
+
+- Lecture: the magic circle, implicit and explicit rules
+- Group work: make progress on development
+
+### Assessment
+
+- Create a page on [itch.io](https://itch.io) to publish your game
+- Find people who are not in the class to playtest your game, and come ready to report
 
 ## Class 10 - Playtest and Polish
 
