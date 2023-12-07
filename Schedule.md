@@ -157,9 +157,9 @@ This session focuses on what happens _before_ and _after_ the players start the 
 
 ### Outlines
 
+- Guest Lecture and playtest: [Mattias Ljungström](https://www.spacesofplay.com/about/)
 - Lecture: transmedia storytelling and access
 - Tutorial: video documentation from within Unity
-- Report on the external playtest
 - Group work: make progress on development
 
 ### Homework
