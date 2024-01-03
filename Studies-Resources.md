@@ -2,6 +2,10 @@
 
 This page includes more theoretical resources, pertaining to game studies.
 
+## Theories of play
+
+- [Man, Play and Games](https://voidnetwork.gr/wp-content/uploads/2016/09/Man-Play-and-Games-by-Roger-Caillois.pdf), Roger Caillois, a sociology study of the types of play that exist in society.
+
 ## Interactive Storytelling
 
 - [Ghost in the Empathy Machine: Exploring the Player-Character Connection in 'Life is Strange: True Colors'](https://gdcvault.com/play/1027732/Ghost-in-the-Empathy-Machine)
