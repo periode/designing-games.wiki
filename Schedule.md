@@ -56,7 +56,7 @@ In this session, we focus on the concept of mechanic: what kinds of actions can 
 ### Outlines
 
 - Overview of different kinds of skillful, random, reflective and performative mechanics
-- Guest lecture: Marina Diez
+- Guest lecture: [Marina Diez](https://marinadiez.carrd.co/)
 - Audio-visual assets in Unity
 
 ### Homework (due next session)
@@ -119,7 +119,7 @@ In this session, we look at games as autonomous dynamic systems, especially thro
 
 - Lecture: Markov chains, tuning and object-orientation
 - Tutorial: Animations in Unity
-- Guest lecture: TBD
+- Guest lecture: [Robin Baumgarten](https://www.wobblylabs.com/)
 - In-class work on game development
 
 ### Homework (due next session)
