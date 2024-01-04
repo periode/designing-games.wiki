@@ -19,7 +19,7 @@ In this session, we will introduce the class, the field of game design, and the 
 
 ### Homework (due next session)
 
-- Reading from Rules of Play, pp.39-69, Design, Systems and Interactivity sections (approx 30 pages or 60 minutes of reading)
+- Reading from Rules of Play, pp.39-69, Design, Systems and Interactivity sections (approx 30 pages or 60 minutes of reading). Or pp. 73-131 from [this version](https://s3.amazonaws.com/arena-attachments/1743275/46c6c2bbd3c9ba85457e6d59a1d884e7.pdf?1518383158).
 - Watch videos 1 & 2 from the Unity tutorials (approx 30 minutes per video, 1 hour total)
 
 ## Class 2 – Prototyping Games
