@@ -33,15 +33,12 @@ In this session, we focus on brainstorming games: how do we come up with goals? 
 
 ### Outlines
 
-- Lecture: goals, means, exceptions
-- Exercise: design a game with dice and paper
+- Lecture: overview of different kinds of games
 - Tutorial: Writing Pong in Unity
 
 ### Homework (due next session)
 
-- Include and code one new rule, goal or exception in your Pong prototype
-- Play one game from <https://pippinbarr.com/games/>. Come ready to discuss it in class
-- (OPTIONAL) Read [Computation: Is Your Computer Having Fun?](https://watermark.silverchair.com/c000900_9780262375115.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAA1AwggNMBgkqhkiG9w0BBwagggM9MIIDOQIBADCCAzIGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMhW-9Q6UTeebUueTrAgEQgIIDAzQGXSZmOL8gj6u7hzNUplfh55ssjxIYWc-MSPYVXe8AGuCjG6L-LcLhjK6OZfcwMwJ3boQqxPXUmlZ-E033T1twMKEAvuxWuVPLVewnfZhnTjC8Ls4gKp13HgEhvjj8xpy2hXeGk8do8UYYKlRVVbKaQeBqxVVflyoAdWR8CSKyrtV1QA8qXvc-PPztYeEB2z2-zQkewyn8sJPA50KhzQf4Y5G9KWjfWma1svsJtqwkMCc7G5WlbCeFNfa4YysRQVfWleTE17Esy_krCqCYOkfG4u79_yYugYcHbvHX_ixRNnXkw6WtIbUgZu0GYNGBh28g0eAPfIbhlNYF2dUy8OvmqFZO8G69JyCd0rHFYlCBO48U6SJkq-6hycnIF0W_w3c68cgf5qpmnd24pTcGy2EL6gFJYMayMxOlteDTGXNLDsMLCF_M_ERBRojxOdfUnDMC2PEiheXDIRWtW_O92dd9vkcGJa8mT-2hAm9wUvVulXytryh65_xJ9FI6RnJrq5qKAX8Z9hsZesEAOH1kNpl5FPsQzmnaIKu2QS5Ft2RkL2Ko-nEZC6166wvmqPMhnBqVpFCtUOZx8DFcwMrFKWlU_5oZ7_5kdiSqNDFMsbhtGrrMDTGDDXU9GhsZoTXjJB999ubL03g1Zq21xQQcow9WvEggPPfPWXI2mz2c8zIR4f1JqcvGvkzE3dUAef0XLQGEnIUvL_6PPxhzj9BBYfIH6nZCqEhcIYmK5QamgHRSNDoip1NakuV1b5DNgZgaF7Gq8l0uj3h5VX5XxN3eiIGWpRkq7LUM8oxE3xWr_9dvF6zbYxuozhacbq_VohxvBvFZo4EECCB8KrVq_1V6vHgEvYLLejbsHK1O81MxE2NirjyilRJEsmgCvIkzQsIzarJ-DFeBOJ3pxkOKeEZDtMygfPl3bQWcoUCyrL9NfkBDf8FhVSe2eOtAdv7y7Grou0F6mD7MK1MHSRDgz7j7B_VKF70v1ZpsJdyb_dd71c43iCUuM9cW2mBQ1ZDGknG4yW973Q) from The Stuff Games are Made Of, by Pippin Barr,  (approx 15 pages or 45 minutes of reading)
+- Make one modification on your Pong prototype (e.g. one new rule, goal, mechanic or exception)
 - Sketch out an idea of a game you would like to design and develop for the rest of the semester, and post it [on the discussions topic](https://github.com/periode/designing-games/discussions/1).
 
 ## Class 3 – Core Mechanics
@@ -57,7 +54,8 @@ In this session, we focus on the concept of mechanic: what kinds of actions can 
 
 - Overview of different kinds of skillful, random, reflective and performative mechanics
 - Guest lecture: [Marina Diez](https://marinadiez.carrd.co/)
-- Audio-visual assets in Unity
+- Exercise: design a game with dice and paper
+- User Interface
 
 ### Homework (due next session)
 
