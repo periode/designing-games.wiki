@@ -54,13 +54,13 @@ In this session, we focus on the concept of mechanic: what kinds of actions can 
 
 - Overview of different kinds of skillful, random, reflective and performative mechanics
 - Guest lecture: [Marina Diez](https://marinadiez.carrd.co/)
-- Exercise: design a game with dice and paper
+- Discussing ideas and forming groups
 - User Interface
 
 ### Homework (due next session)
 
 - Read [Game Loop](http://gameprogrammingpatterns.com/game-loop.html) (approx 60 minutes of reading)
-- Work on your paper prototype to present to the class
+- Meet with your group and agree on a common direction for your game
 
 ## Class 4 – Game Development Workflows
 
@@ -69,18 +69,17 @@ In this session, we will focus on the programming-side of game development. How 
 ### Objectives
 
 - Learn about best practices in game development workflow
-- Finalize your game design
+- Exercise: design a game with dice and paper
 
 ### Outlines
 
-- Discuss the reading
 - Present your paper core prototype in a playtesting session
 - Tutorial: Working in Unity collaboratively
 
 ### Homework (due next session)
 
 - Set up a Unity development environment for your group
-- Start planning your development work for the remaining sessions
+- Based on class feedback, make improvements to your paper prototype
 - Read Henry Jenkins, [Game Design as Narrative Architecture](https://web.mit.edu/~21fms/People/henry3/games&narrative.html) (12 pages, approx 30 to 45 minutes of reading)
 
 ## Class 5 – Ludology and Narratology
