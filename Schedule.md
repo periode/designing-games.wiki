@@ -74,11 +74,9 @@ In this session, we will focus on the programming-side of game development. How 
 ### Outlines
 
 - Present your paper core prototype in a playtesting session
-- Tutorial: Working in Unity collaboratively
 
 ### Homework (due next session)
 
-- Set up a Unity development environment for your group
 - Based on class feedback, make improvements to your paper prototype
 - Read Henry Jenkins, [Game Design as Narrative Architecture](https://web.mit.edu/~21fms/People/henry3/games&narrative.html) (12 pages, approx 30 to 45 minutes of reading)
 
@@ -89,19 +87,17 @@ This session will provide an overview of the (former) debate between story and m
 ### Objectives
 
 - Introduce the relationship between fiction and action in a game world
-- Get started developing your design
 
 ### Outlines
 
 - Lecture: Worldbuilding in games with spatial narratives and procedural rhetoric
 - Group work: start working on your games
-- Tutorial: narrative prototypes in Twine
+- Tutorial: Working in Unity collaboratively
 
 ### Homework (due next session)
 
 - Prepare a list of text, audio and visual assets needed for your game
 - Start implementing your core mechanic
-- Represent your game through a Twine prototype
 
 ## Class 6 – Systems, Agents and Objects
 
