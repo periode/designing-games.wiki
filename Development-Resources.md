@@ -18,6 +18,11 @@ You can install Unity with the [Unity Hub](https://unity.com/download), and the 
 - - [7 - events and coroutines](https://www.youtube.com/watch?v=I8aweZgpbJ8&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=7)
 - - [8 - building and scene management](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8)
 
+## Paper Prototyping
+
+- [MIT Game Lab Workshop](https://ocw.mit.edu/courses/cms-611j-creating-video-games-fall-2014/resources/mitcms_611jf14_paper_prot/)
+
+
 ## Additional tutorials
 
 - [Aidan's LowRes Unity workshops](https://drive.google.com/drive/u/1/folders/1vbeZkJUSDC_qFWjgizpOpSAyLSwsYzVh) - recordings of aidan's unity workshops during fall 2021.
