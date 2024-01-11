@@ -96,8 +96,8 @@ This session will provide an overview of the (former) debate between story and m
 
 ### Homework (due next session)
 
-- Prepare a list of text, audio and visual assets needed for your game
-- Start implementing your core mechanic
+- Prepare a list of text, audio and visual assets needed for your game on the [discussions post](https://github.com/periode/designing-games/discussions/2)
+- Setup your group project as a [collaborative project](https://learn.unity.com/project/getting-started-with-plastic-scm).
 
 ## Class 6 – Systems, Agents and Objects
 
@@ -111,7 +111,7 @@ In this session, we look at games as autonomous dynamic systems, especially thro
 ### Outlines
 
 - Lecture: Markov chains, tuning and object-orientation
-- Tutorial: Animations in Unity
+- Tutorial: Sound and animations in Unity
 - Guest lecture: [Robin Baumgarten](https://www.wobblylabs.com/)
 - In-class work on game development
 
