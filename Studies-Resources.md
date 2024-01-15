@@ -4,6 +4,7 @@ This page includes more theoretical resources, pertaining to game studies.
 
 ## Theories of play
 
+- [Rules of Play](https://github.com/periode/designing-games/blob/main/resources/Rules_of_play.pdf), Katie Salen and Eric Zimmermann, MIT Press, 2004.
 - [Man, Play and Games](https://voidnetwork.gr/wp-content/uploads/2016/09/Man-Play-and-Games-by-Roger-Caillois.pdf), Roger Caillois, a sociology study of the types of play that exist in society.
 - [The Game, the Player, the World: Looking for a Heart of Gameness](https://www.jesperjuul.net/text/gameplayerworld/), Jesper Juul, an overview of general definitions of games as they relate specifically to computer systems.
 
