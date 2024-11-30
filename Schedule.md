@@ -62,6 +62,10 @@ In this session, we focus on the concept of mechanic: what kinds of actions can 
 - Read [Game Loop](http://gameprogrammingpatterns.com/game-loop.html) (approx 60 minutes of reading)
 - Meet with your group and agree on a common direction for your game
 
+### Site visit
+
+- [Computerspielemuseum](https://www.computerspielemuseum.de/en/43-Homepage.htm) (date tbd)
+
 ## Class 4 – Game Development Workflows
 
 In this session, we will focus on the programming-side of game development. How do we organize the work, the assets and the code? How can we collaborate on a single codebase without conflicts?
@@ -151,7 +155,7 @@ This session focuses on what happens _before_ and _after_ the players start the 
 
 ### Outlines
 
-- Guest Lecture and playtest: [Mattias Ljungström](https://www.spacesofplay.com/about/)
+- Guest Lecture and playtest: [Augustin Gressier](https://www.augustingressier.com)
 - Lecture: transmedia storytelling and access
 - Tutorial: video documentation from within Unity
 - Group work: make progress on development
