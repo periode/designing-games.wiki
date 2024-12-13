@@ -53,7 +53,6 @@ In this session, we focus on the concept of mechanic: what kinds of actions can 
 ### Outlines
 
 - Overview of different kinds of skillful, random, reflective and performative mechanics
-- Guest lecture: [Marina Diez](https://marinadiez.carrd.co/)
 - Discussing ideas and forming groups
 - User Interface
 
@@ -73,6 +72,7 @@ In this session, we will focus on the programming-side of game development. How 
 ### Objectives
 
 - Learn about best practices in game development workflow
+- Guest lecture: [Marina Diez](https://marinadiez.carrd.co/)
 - Exercise: design a game with dice and paper
 
 ### Outlines
