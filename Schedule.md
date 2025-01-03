@@ -81,7 +81,7 @@ In this session, we will focus on the programming-side of game development. How 
 
 ### Homework (due next session)
 
-- Based on class feedback, make improvements to your paper prototype
+- Setup your group project as a [collaborative project](https://learn.unity.com/project/getting-started-with-plastic-scm).
 - Read Henry Jenkins, [Game Design as Narrative Architecture](https://web.mit.edu/~21fms/People/henry3/games&narrative.html) (12 pages, approx 30 to 45 minutes of reading)
 
 ## Class 5 – Ludology and Narratology
@@ -101,7 +101,7 @@ This session will provide an overview of the (former) debate between story and m
 ### Homework (due next session)
 
 - Prepare a list of text, audio and visual assets needed for your game on the [discussions post](https://github.com/periode/designing-games/discussions/2)
-- Setup your group project as a [collaborative project](https://learn.unity.com/project/getting-started-with-plastic-scm).
+- Make progress on your game, and come ready to discuss it in class.
 
 ## Class 6 – Systems, Agents and Objects
 
