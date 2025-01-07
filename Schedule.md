@@ -38,8 +38,8 @@ In this session, we focus on brainstorming games: how do we come up with goals? 
 
 ### Homework (due next session)
 
-- Make one modification on your Pong prototype (e.g. one new rule, goal, mechanic or exception)
-- Sketch out an idea of a game you would like to design and develop for the rest of the semester, and post it [on the discussions topic](https://github.com/periode/designing-games/discussions/1).
+- Add one other paddle on your Pong prototype. __Extra__: Make the ball reset its position if it goes too far on the left or on the right.
+- Sketch out an idea of a game you would like to design and develop for the rest of the semester, and post it [on the discussions topic](https://github.com/periode/designing-games/discussions/1). Come ready to talk about it in class.
 
 ## Class 3 – Core Mechanics
 
