@@ -101,7 +101,7 @@ This session will provide an overview of the (former) debate between story and m
 ### Homework (due next session)
 
 - Setup your group project as a [collaborative project](https://learn.unity.com/project/getting-started-with-plastic-scm).
-- Prepare a list of text, audio and visual assets needed for your game on the [discussions post](https://github.com/periode/designing-games/discussions/2)
+- Prepare a list of assets needed for your game, a retroplanning and a kanban board for your project. Post it on the [discussions post](https://github.com/periode/designing-games/discussions/2)
 - Make progress on your game, and come ready to discuss it in class.
 
 ## Class 6 – Systems, Agents and Objects
