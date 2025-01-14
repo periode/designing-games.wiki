@@ -142,8 +142,7 @@ This session looks at how information can be managed in order to create tension 
 
 ### Homework (due next session)
 
-- Read Chapter 1 from [Homo Ludens](https://archive.org/details/homo_ludens_johan_huizinga_routledge_1949_/page/n5/mode/2up) (approx 20 pages or 60 minutes of reading)
-- Implement the essential sounds of your game
+- Make progress on your game, such that it is in a playable state for playtest!
 
 ## Class 8 – Tutorials and Access
 
