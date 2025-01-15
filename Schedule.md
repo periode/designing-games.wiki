@@ -162,8 +162,8 @@ This session focuses on what happens _before_ and _after_ the players start the 
 
 ### Homework
 
-- Complete your itch.io page, including the ruleset
-- Finish your game and come ready to present it in class
+- Read Chapter 1 from Homo Ludens, ([internet archive](https://archive.org/details/homo_ludens_johan_huizinga_routledge_1949_/page/n5/mode/2up), [pdf](https://github.com/periode/designing-games/blob/main/resources/Johan%20H.%20Huizinga%20-%20Homo%20Ludens.pdf)) (approx 20 pages or 60 minutes of reading)
+- Make progress on your game and come ready to present it in class.
 
 
 ## Class 9 - Games and Culture
@@ -180,10 +180,10 @@ This session looks at the relationship between games and culture, and whether pl
 - Lecture: the magic circle, implicit and explicit rules
 - Group work: make progress on development
 
-### Assessment
+### Homework (due next class)
 
-- Create a page on [itch.io](https://itch.io) to publish your game
-- Find people who are not in the class to playtest your game, and come ready to report
+- Record and edit a trailer for your game.
+- Find people who are not in the class to playtest your game, and report on the playtest.
 
 ## Class 10 - Playtest and Polish
 
