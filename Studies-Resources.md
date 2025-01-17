@@ -8,6 +8,7 @@ This page includes more theoretical resources, pertaining to game studies.
 - [Juice it or Lose it](https://gdcvault.com/play/1016487/Juice-It-or-Lose), a talk about juicing up a game!
 - [Melos Han-Tani](https://substack.com/@hantani), a newsletter about music and games
 - [Pippin Barr](https://pippinbarr.com/games/), experimental game designer
+- [A Game Design vocabulary](https://ptgmedia.pearsoncmg.com/images/9780321886927/samplepages/0321886925.pdf), Anna Anthropy and Mary Flanagan.
 
 ## Theories of play
 
