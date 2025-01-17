@@ -2,6 +2,13 @@
 
 This page includes more theoretical resources, pertaining to game studies.
 
+## Design resources
+
+- [Change and Constant: breaking conventions](https://gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions), a talk by the designers of Breath of the Wild
+- [Juice it or Lose it](https://gdcvault.com/play/1016487/Juice-It-or-Lose), a talk about juicing up a game!
+- [Melos Han-Tani](https://substack.com/@hantani), a newsletter about music and games
+- [Pippin Barr](https://pippinbarr.com/games/), experimental game designer
+
 ## Theories of play
 
 - [Rules of Play](https://github.com/periode/designing-games/blob/main/resources/Rules_of_play.pdf), Katie Salen and Eric Zimmermann, MIT Press, 2004.
