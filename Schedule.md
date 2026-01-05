@@ -117,7 +117,6 @@ In this session, we look at games as autonomous dynamic systems, especially thro
 
 - Lecture: Markov chains, tuning and object-orientation
 - Tutorial: Sound and animations in Unity
-- Guest lecture: [Robin Baumgarten](https://www.wobblylabs.com/)
 - In-class work on game development
 
 ### Homework (due next session)
@@ -137,7 +136,6 @@ This session looks at how information can be managed in order to create tension 
 ### Outlines
 
 - Lecture: chance in games
-- Tutorial: Sound engine in Unity
 - Tutorial: Tuning parameters and adding juice
 
 ### Homework (due next session)
