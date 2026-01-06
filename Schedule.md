@@ -58,7 +58,6 @@ In this session, we focus on the concept of mechanic: what kinds of actions can 
 
 ### Homework (due next session)
 
-- Read [Game Loop](http://gameprogrammingpatterns.com/game-loop.html) (approx 60 minutes of reading)
 - Meet with your group and agree on a common direction for your game
 
 ### Site visit
