@@ -100,7 +100,7 @@ This session will provide an overview of the (former) debate between story and m
 ### Homework (due next session)
 
 - Setup your group project as a [collaborative project](https://learn.unity.com/project/getting-started-with-plastic-scm).
-- Prepare a list of assets needed for your game, a retroplanning and a kanban board for your project. Post it on the [discussions post](https://github.com/periode/designing-games/discussions/2)
+- Write a short text about the story of your game, post it on [the discussions post](https://github.com/periode/designing-games/discussions/3).
 - Make progress on your game, and come ready to discuss it in class.
 
 ## Class 6 – Systems, Agents and Objects
@@ -120,6 +120,7 @@ In this session, we look at games as autonomous dynamic systems, especially thro
 
 ### Homework (due next session)
 
+- Prepare a list of assets needed for your game, a retroplanning and a kanban board for your project. Post it on the [discussions post](https://github.com/periode/designing-games/discussions/2)
 - Make progress on your game, such that it is in a playable state for playtest
 
 ## Class 7 – Uncertainty, Agency and Information
